@@ -3,6 +3,8 @@
 DirectX 12 で **頂点変換だけ** を使って、回転する立方体を描画するサンプルです。
 ライティングやテクスチャは使わず、ワールド・ビュー・プロジェクション行列で頂点を変換する処理に絞っています。
 
+解説記事: [DirectX 12で頂点変換だけを使って立方体を回転させる｜Visual Studio 2026用ソリューション付き](https://massie0414.com/index.php/game_production/directx/directx12/18414/)
+
 ## 動作環境
 
 - Windows 10 / 11 (x64)
